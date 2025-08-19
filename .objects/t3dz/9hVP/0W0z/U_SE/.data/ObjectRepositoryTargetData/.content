@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="sff-rKcF80-NsUMj2q5ZAw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/reports/upload" CVScreenId="03bd093d-4dd0-42cf-8dc4-dd1af34575a6" CvElementArea="101, 749, 147, 43" CvTextArea="116, 761, 117, 21" CvTextArgument="Upload Report" CvType="Button" DesignTimeRectangle="103, 750, 145, 42" ElementType="Button" FullSelectorArgument="&lt;webctrl id='buttonUpload' tag='BUTTON' /&gt;" Guid="c5f1fd1e-82e0-41aa-a49a-766a847186d2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Upload Yearly Report' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="bc3a4dd88f4396c64f649cc3f59a979d.png" xmlns="">0dkQTRu5ErUG4lrh9WBq3Hg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ObLE687ws0u3S7iE8vWDYA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/work-items/104563713" CVScreenId="a0e98b30-5280-4ac7-a312-eb2263d8b7d1" CvTextArea="254, 300, 623, 37" CvTextArgument="Work Items - Work Item Details" CvType="Text" DesignTimeRectangle="257, 295, 1425, 61" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='H1' /&gt;" Guid="8075be06-02bf-40f1-b1dc-54463019c8fb" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Work Items' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="afffc28c96e42c5b88513752cc0aab2a.png" xmlns="">0HsOCFtEmK0WYvYeMGCmU3w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

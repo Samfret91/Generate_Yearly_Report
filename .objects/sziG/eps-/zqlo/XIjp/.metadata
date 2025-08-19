@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Select Year",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "XIjpEfHgREWgWBswPyUunw",
+  "Reference": "eilJQRKyfEmyecDRzfPtHw/XIjpEfHgREWgWBswPyUunw",
+  "ParentRef": "eilJQRKyfEmyecDRzfPtHw/zqloYMwisUSyEK2cmbSzmQ",
+  "Created": "2025-07-08T12:22:48.8354358Z",
+  "Updated": "2025-07-08T12:22:48.8354358Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.7.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

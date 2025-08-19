@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Work Items - Work Item …",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "dx0Qvwp9SkmrLpLsdsbgDg",
+  "Reference": "eilJQRKyfEmyecDRzfPtHw/dx0Qvwp9SkmrLpLsdsbgDg",
+  "ParentRef": "eilJQRKyfEmyecDRzfPtHw/39Q44KvPn0CZfZygTXKqOw",
+  "Created": "2025-07-01T12:36:27.1143868Z",
+  "Updated": "2025-07-01T12:36:27.1143868Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.7.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

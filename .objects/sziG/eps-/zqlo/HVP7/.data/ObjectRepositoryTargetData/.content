@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ddvoyYuAM0Wc1OJgkQxfeA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com" CVScreenId="63646b6b-2cd9-4f30-aff0-668dd4db1a19" CvElementArea="331, 810, 257, 61" CvTextArea="431, 830, 80, 25" CvTextArgument="Reports" CvType="Button" DesignTimeRectangle="334, 812, 250, 57" ElementType="Button" FullSelectorArgument="&lt;webctrl aaname='                  Reports' parentid='dashmenu' tag='BUTTON' /&gt;" Guid="07774b4c-5925-4eeb-ae04-c8a0b7967c04" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Dashboard' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="None">
+      <imageRef attrName="InformativeScreenshot" originalValue="8c155f5f39700060484571094a22794f.png" xmlns="">0K7W6vR5Uuk-YzaPWeUhaxA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Hover</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

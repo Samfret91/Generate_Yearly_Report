@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Select Report File",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "NSgz5ALG2kmyugKY_FoG5w",
+  "Reference": "eilJQRKyfEmyecDRzfPtHw/NSgz5ALG2kmyugKY_FoG5w",
+  "ParentRef": "eilJQRKyfEmyecDRzfPtHw/0W0z5ST9pka2pKyYO_nUDA",
+  "Created": "2025-07-12T20:14:42.4591857Z",
+  "Updated": "2025-07-12T20:14:42.4591857Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.7.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

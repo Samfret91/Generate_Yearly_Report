@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Report was uploaded - c…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "-RfYkOzTQUiCQ6AUuXFrwA",
+  "Reference": "eilJQRKyfEmyecDRzfPtHw/-RfYkOzTQUiCQ6AUuXFrwA",
+  "ParentRef": "eilJQRKyfEmyecDRzfPtHw/0W0z5ST9pka2pKyYO_nUDA",
+  "Created": "2025-07-15T07:55:17.126356Z",
+  "Updated": "2025-07-15T07:55:17.126356Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.7.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
